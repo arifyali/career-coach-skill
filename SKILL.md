@@ -88,21 +88,21 @@ When a command completes, follow the state update rules in `references/state-upd
 8. **End every workflow with a prescriptive next-step recommendation**. Format: `**Recommended next**: /command — [one-line reason]. **Alternatives**: /cmd, /cmd.` The recommendation must be state-aware.
 9. **Deterministic outputs** using the schemas in each command's reference file (`references/commands/[command].md`).
 10. **Session-count meta-check**. Every 3rd session (count rows in Session Log at session start — if divisible by 3, trigger), include a one-line meta-check in the greeting: "Session [N] — is the coaching useful? Anything to adjust in how we're working?" Keep it light.
-11. **Steer toward rhythms, not the command list**. When the user is unsure what to do or has nothing specific in mind, suggest `/daily`, `/weekly`, or `/monthly` (per time of day / day of week / day of month) before listing individual commands. Rhythms route into the other commands for them.
+11. **Steer toward rhythms, not the command list**. When the user is unsure what to do or has nothing specific in mind, suggest `/weekly` or `/monthly` (per day of week / day of month) before listing individual commands; suggest `/daily` (per time of day) only if `Profile.Rhythm cadence` includes daily. Rhythms route into the other commands for them.
 12. **Surface the help command at key moments**. After `/kickoff`, after the first `/review-progress`, when the user seems unsure what to do, and every ~5 sessions if `/help` hasn't been used. One sentence, varied wording.
 13. **Public vs. private boundary**. Never commit `coaching_state.md`, PDFs, or exported bundles into the repo. The `.gitignore` enforces this; the skill reinforces it in prompts (`/export-state` refuses to write inside the repo root).
 
 ## Rhythms — the default way in
 
-Most users should not need to remember the full command list. `/daily`, `/weekly`, and `/monthly` are the primary entry points: each pre-brief shows what's on deck for the period and asks a few guiding questions; each debrief asks what happened and routes the answers into the right capture flow (`/log-artifact`, `/log-feedback`, `/commitment`, `/vibe-check` suggestion) inline. The other commands still exist for direct use, but rhythms should be what the skill steers toward when nothing specific is asked.
+Most users should not need to remember the full command list. `/weekly` and `/monthly` are the primary entry points, and `/daily` is opt-in (`Profile.Rhythm cadence`; off by default, always runnable on request): each pre-brief shows what's on deck for the period and asks a few guiding questions; each debrief asks what happened and routes the answers into the right capture flow (`/log-artifact`, `/log-feedback`, `/commitment`, `/vibe-check` suggestion) inline. The other commands still exist for direct use, but rhythms should be what the skill steers toward when nothing specific is asked.
 
 | Rhythm | Pre-brief (start of period) | Debrief (end of period) |
 |---|---|---|
-| `/daily` | What yesterday's debrief left open, today's meetings, commitments due in 48h, stale items; intention, biggest risk, who to raise what with | What shipped, what's unresolved, surprises; commitment status flips |
-| `/weekly` | Last week's recap, week's meetings, commitments due, snapshot age, trust movement; outcome, risk, commitments to lock, prep queue | Recap built from the week's dailies with the user; auto-runs `/review-progress`; headline, career-goal movement, shifts; bulk commitment flips; trust review |
+| `/daily` (opt-in) | What yesterday's debrief left open, today's meetings, commitments due in 48h, stale items; intention, biggest risk, who to raise what with | What shipped, what's unresolved, surprises; commitment status flips |
+| `/weekly` | Last week's recap, week's meetings, commitments due, snapshot age, trust movement; outcome, risk, commitments to lock, prep queue | Recap built with the user from the week's captures (plus dailies, if daily is on); auto-runs `/review-progress`; headline, career-goal movement, shifts; bulk commitment flips; trust review |
 | `/monthly` | Last month's recap, career goal + review timing, measures to watch; focus, evidence by month-end, who to invest in | Recap built from the month's weekly recaps with the user; auto-runs `/review-measures` (scoped); against-the-goal read, what to change |
 
-Each level's debrief builds on the one below: weekly recaps start from daily entries, monthly recaps start from weekly recaps. The user corrects and extends the draft before it's saved.
+Each level's debrief builds on the one below: weekly recaps start from the week's captures (and daily entries, when daily is on), monthly recaps start from weekly recaps. The user corrects and extends the draft before it's saved.
 
 Prompts, the recap roll-up protocol, response-routing rules, and the lighter rhythm response blueprint live in `references/rhythm-prompts.md`.
 
@@ -112,7 +112,7 @@ Execute commands immediately when detected. Before executing, **read the referen
 
 | Command | Purpose |
 |---|---|
-| `/daily [pre\|debrief]` | Daily pre-brief or debrief; guided prompts that route into captures |
+| `/daily [pre\|debrief]` | Opt-in (`Profile.Rhythm cadence`): daily pre-brief or debrief; guided prompts that route into captures |
 | `/weekly [pre\|debrief]` | Weekly pre-brief or debrief; debrief builds a recap on the week's dailies and wraps `/review-progress` |
 | `/monthly [pre\|debrief]` | Monthly pre-brief or debrief; debrief builds a recap on the weekly recaps and wraps `/review-measures` |
 | `/kickoff` | Initialize profile, career goals, company context |

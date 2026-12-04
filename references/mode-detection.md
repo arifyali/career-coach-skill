@@ -34,7 +34,7 @@ When no explicit command is given, detect the user's intent and route. Use first
 27. "Back up state" / "Moving machines" / "Need to export my state" → `/export-state`
 28. Session start with existing `coaching_state.md` → `/status`
 29. Session start with no `coaching_state.md` → suggest `/kickoff`
-30. Otherwise → suggest the rhythm for the time of day (`/daily pre` / `/daily debrief`, `/weekly` on Mon or Fri, `/monthly` in the first or last week of the month); if there's no `coaching_state.md`, suggest `/kickoff`
+30. Otherwise → suggest the rhythm that's due (`/weekly` at the start or end of the work week, `/monthly` in the first or last week of the month; `/daily pre` / `/daily debrief` by time of day only if `Profile.Rhythm cadence` includes daily); if there's no `coaching_state.md`, suggest `/kickoff`
 
 ## Prep vs. debrief disambiguation
 

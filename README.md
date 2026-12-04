@@ -15,11 +15,11 @@ Designed to flex across Data Scientist, Analytics Engineer, BI Engineer, Data PM
 
 ## Commands at a glance
 
-Day to day you mostly need the rhythms: `/daily`, `/weekly`, and `/monthly`. They show what's on deck, ask a few guiding questions, and route your answers into the capture commands below so you don't have to pick one yourself. Weekly and monthly debriefs start from a recap drafted from the level below, which you correct and extend. Everything else is there for when you want to go direct.
+Day to day you mostly need the rhythms: `/weekly` and `/monthly`, plus `/daily` if you opt in (set `Rhythm cadence` in your profile, or say yes at `/kickoff`). They show what's on deck, ask a few guiding questions, and route your answers into the capture commands below so you don't have to pick one yourself. Weekly and monthly debriefs start from a recap drafted from the level below, which you correct and extend. Everything else is there for when you want to go direct.
 
 | Phase | Command | When to use |
 |---|---|---|
-| Rhythm | `/daily [pre\|debrief]` | Start and end of each day — quick brief, guided prompts, commitment flips |
+| Rhythm | `/daily [pre\|debrief]` | Opt-in. Start and end of each day — quick brief, guided prompts, commitment flips |
 | Rhythm | `/weekly [pre\|debrief]` | Start and end of each week — recap from your dailies, `/review-progress`, bulk commitment flips, trust review |
 | Rhythm | `/monthly [pre\|debrief]` | Start and end of each month — set a focus; recap from your weeklies, scoped `/review-measures` |
 | Setup | `/kickoff` | First run; also when role, level, or career goals change |
@@ -100,13 +100,17 @@ LinkedIn PDFs: on LinkedIn, go to a profile -> "More" -> "Save to PDF". The skil
 ### 4. Run the rhythms
 
 ```
-/daily               # morning: today's meetings + commitments due, then intention / risk / who to raise what with
-/daily               # evening: what shipped / unresolved / surprises, then flip commitment statuses
 /weekly              # Monday: week ahead, commitments to lock, meetings worth prepping
-/weekly              # Friday: recap drafted from your dailies, progress read, commitment flips, trust review
+/weekly              # Friday: recap drafted from the week's captures, progress read, commitment flips, trust review
 /monthly             # 1st week: pick the month's focus measure and the evidence you want by month-end
 /monthly             # last week: recap drafted from your weeklies, measure review, what to change
+
+# Opt-in (Rhythm cadence: daily + weekly + monthly):
+/daily               # morning: today's meetings + commitments due, then intention / risk / who to raise what with
+/daily               # evening: what shipped / unresolved / surprises, then flip commitment statuses
 ```
+
+Weekly and monthly are the default cadence. Daily briefs are off unless you turn them on at `/kickoff` or set `Rhythm cadence` in your profile; you can still run `/daily` any time.
 
 Mode (pre vs. debrief) is inferred from time of day / day of week / day of month; pass `pre` or `debrief` to force it. Answers that sound like a shipped outcome, feedback, or a commitment get offered as a capture — nothing is written until you accept. Skip any prompt; the rituals don't nag.
 
