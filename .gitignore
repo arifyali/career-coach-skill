@@ -4,6 +4,10 @@
 # Personal coaching data — contains goals, performance measures, 1:1 notes, feedback, artifacts
 coaching_state.md
 coaching_state.local.md
+coaching_archive.md
+wins_ledger.md
+coaching_state_backup_*.md
+cross_merchant_watchlist.md
 
 # Personal uploads (LinkedIn PDFs, leveling docs, team OKRs, etc.)
 uploads/
