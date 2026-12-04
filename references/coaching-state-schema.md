@@ -14,6 +14,7 @@ Last updated: [date]
 - Review cycle timeline: [date of next formal review, or "ongoing"]
 - Role start date: [YYYY-MM-DD the user started (or starts) this role — drives the ramp period; empty = no ramp]
 - Ramp period (days): [60-180, default 90 — see Ramp Period in references/rubric-performance.md]
+- Rhythm cadence: [`weekly + monthly` (default) / `daily + weekly + monthly` — daily is opt-in; when off, the skill never suggests or nudges toward `/daily`, but the user can still run it]
 - Feedback directness: [1-5]
 - Biggest career concern:
 - Mentee flag: [self / mentee <handle>]

@@ -75,7 +75,8 @@ Write to `Company Context.Role-to-priority mapping`. This field is critical: it 
 1. "On a 1-5 scale, how direct should my feedback be? 5 = maximum directness, 1 = heavy encouragement framing. Default is 5." Write to `Profile.Feedback directness`.
 2. "What's your biggest career concern right now?" Write to `Profile.Biggest career concern`. If no concern, write `none stated`.
 3. "Are you running this for yourself or for a mentee?" Write to `Profile.Mentee flag`.
-4. "Where should artifact exports go for interview prep? Default: `../interview-coach-skill/inbox/career-artifacts.md`. If you don't use interview-coach-skill, say `none`." Write to `Profile.Interview-coach export path`.
+4. "By default we check in weekly and monthly. Want a short daily brief too (morning pre-brief, end-of-day debrief)? Default: no." Write `weekly + monthly` or `daily + weekly + monthly` to `Profile.Rhythm cadence`.
+5. "Where should artifact exports go for interview prep? Default: `../interview-coach-skill/inbox/career-artifacts.md`. If you don't use interview-coach-skill, say `none`." Write to `Profile.Interview-coach export path`.
 
 ## Step 7 — First-session recommendations
 
@@ -96,6 +97,7 @@ Write a Session Log row: `kickoff | Profile + Career Goals + Company Context ini
 - Company: [company], review cycle: [date or "ongoing"]
 - Role start date: [date] — ramp: [day N of 90 / starts [date] / complete]
 - Feedback directness: [1-5]
+- Rhythm cadence: [weekly + monthly / daily + weekly + monthly]
 - Mentee flag: [self / mentee <handle>]
 
 ## Career Goals

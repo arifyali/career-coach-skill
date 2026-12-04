@@ -52,7 +52,7 @@ Weekly and monthly debriefs don't start from a blank page. Each builds a draft r
 
 | Debrief | Base layer | Also reads |
 |---|---|---|
-| `/weekly debrief` | The week's `daily-pre` / `daily-debrief` entries | `weekly-pre` entry; captures dated in the week (A###, F###, C### status changes, Meeting Log rows) |
+| `/weekly debrief` | The week's captures; plus `daily-pre` / `daily-debrief` entries when daily is on | `weekly-pre` entry; captures dated in the week (A###, F###, C### status changes, Meeting Log rows) |
 | `/monthly debrief` | The month's `weekly-debrief` `Recap` lines (daily entries for weeks without one) | `monthly-pre` entry; captures dated in the month; Progress Snapshots in the month |
 
 Steps, one question at a time:
@@ -146,4 +146,4 @@ Mirrors `references/vibe-check-rubric.md` and `references/commitment-schema.md`.
 What the skill does:
 - Capture whatever the user offers.
 - Note empty entries in Rhythms (useful signal across weeks even if a single day is empty).
-- At the weekly debrief, if 3+ daily entries were empty, surface the pattern once without judgment: "3 of your daily debriefs this week were empty. Not a problem; just naming it in case the daily ritual isn't fitting." Let the user decide what to do.
+- At the weekly debrief (daily cadence only), if 3+ daily entries were empty, surface the pattern once without judgment: "3 of your daily debriefs this week were empty. Not a problem; just naming it in case the daily ritual isn't fitting." Let the user decide what to do.

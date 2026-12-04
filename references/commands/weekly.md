@@ -1,6 +1,6 @@
 # weekly — Weekly brief and debrief
 
-Weekly ritual that zooms out from `/daily`. Pre-brief previews the week ahead (meetings, commitments due, Progress Snapshot age) and picks up where last week's recap left off; debrief builds a week recap on top of the week's daily entries, works with the user to correct and extend it, then wraps `/review-progress` and adds bulk commitment flipping and trust review. The confirmed weekly recap is what `/monthly debrief` builds on.
+Weekly ritual; the default check-in cadence alongside `/monthly` (`/daily` is opt-in). Pre-brief previews the week ahead (meetings, commitments due, Progress Snapshot age) and picks up where last week's recap left off; debrief builds a week recap on top of the week's daily entries, works with the user to correct and extend it, then wraps `/review-progress` and adds bulk commitment flipping and trust review. The confirmed weekly recap is what `/monthly debrief` builds on.
 
 Prompts, routing rules, and the recap roll-up protocol live in `references/rhythm-prompts.md` — read that reference before this file. For debrief, also read `references/commands/review-progress.md` since `/weekly debrief` auto-invokes it.
 
@@ -162,9 +162,9 @@ The weekly debrief is a natural place to force a Priority Move — the user has 
 
 ### Step 8 — Empty-daily-pattern check
 
-If 3+ `daily-pre` or `daily-debrief` entries in the last 7 days were empty (user ran the command, skipped most prompts, Captures was none), surface a single line:
+Only when `Profile.Rhythm cadence` includes daily. If 3+ `daily-pre` or `daily-debrief` entries in the last 7 days were empty (user ran the command, skipped most prompts, Captures was none), surface a single line:
 
-> "3 of your daily rhythm entries this week were empty. Not a problem; just naming it in case the daily ritual isn't fitting your workflow. Could skip to just `/weekly` and run `/daily` only when something's active."
+> "3 of your daily rhythm entries this week were empty. Not a problem; just naming it in case the daily ritual isn't fitting your workflow. Could switch your rhythm cadence back to weekly + monthly and run `/daily` only when something's active."
 
 Per the non-moralizing stance. One-time surface per week; don't repeat it.
 

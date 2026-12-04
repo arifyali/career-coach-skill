@@ -16,6 +16,7 @@ local. Full field definitions live in references/coaching-state-schema.md.
 - Review cycle timeline:
 - Role start date:
 - Ramp period (days): 90
+- Rhythm cadence: weekly + monthly
 - Feedback directness: [1-5]
 - Biggest career concern:
 - Mentee flag: [self / mentee <handle>]

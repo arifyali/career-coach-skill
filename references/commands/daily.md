@@ -2,6 +2,8 @@
 
 Short ritual to protect against forgetting things. Pre-brief in the morning: dashboard (starting with what yesterday's debrief left open) + 2-3 structured prompts + optional paragraph-paste. Debrief at end of day: 2-3 reflective prompts + commitment status flip pass + optional paragraph-paste.
 
+**Opt-in.** Daily is off by default (`Profile.Rhythm cadence: weekly + monthly`). When it's off, the skill never suggests or nudges toward `/daily`, but an explicit `/daily` (or "start my day" / "end of day") still runs normally; don't change the cadence unless the user asks. To turn it on or off, update `Profile.Rhythm cadence`.
+
 Both modes write a Rhythms entry so `/status` can detect "when was the last daily?" and surface cadence nudges. Prompts and routing rules live in `references/rhythm-prompts.md` — read that reference before this file.
 
 ## Invocation
